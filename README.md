@@ -271,7 +271,7 @@ FROM CTE;
 
 ### Dashboard 1: Sales Performance Overview
 
-![Sales Overview](Visuals/Sales_Overview.PNG)
+![Sales Overview](Visuals\Sales_overview.PNG)
 
 **KPIs:**
 - Total Net Revenue: $8.27M
@@ -286,7 +286,7 @@ FROM CTE;
 
 ### Dashboard 2: Customer Insights & Behavior
 
-![Customer Insights](Visuals/Customer_Insights.PNG)
+![Customer Insights](Visuals\Customer_insights.PNG)
 
 **KPIs:**
 - Total Unique Customers: 4,362
